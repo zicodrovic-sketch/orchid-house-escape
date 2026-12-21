@@ -1,0 +1,4 @@
+html, body { margin: 0; padding: 0; background: #04141a; height: 100%; overflow: hidden; }
+#stage { display: flex; align-items: center; justify-content: center; height: 100vh; }
+canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; cursor: pointer;
+  box-shadow: 0 0 80px rgba(20, 120, 130, .45); background: #07222b; }
